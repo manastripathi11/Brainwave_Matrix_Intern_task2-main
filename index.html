@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Cakes - Divine Desserts</title>
+  <link rel="stylesheet" href="menu.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="logo">🍰 Divine Desserts</div>
+
+    <div class="nav-search">
+      <input type="text" placeholder="Search cakes...">
+    </div>
+
+    <nav class="nav-links">
+      <select class="dropdown">
+        <option>Categories</option>
+        <option>Birthday</option>
+        <option>Wedding</option>
+        <option>Chocolate</option>
+        <option>Custom</option>
+      </select>
+
+      <select class="dropdown">
+        <option>Offers</option>
+        <option>New Launch</option>
+        <option>Top Rated</option>
+        <option>Trending</option>
+      </select>
+
+      <div id="authActions" style="display: flex; align-items: center; gap: 10px;">
+        <button class="login-btn">Login</button>
+        <button class="signup-btn">Sign Up</button>
+
+        <!-- Profile display -->
+        <div id="profileInfo" style="display: none; align-items: center; gap: 8px;">
+
+          <div class="profile-wrapper">
+            <img id="profileImage" src="https://i.ibb.co/9H2zDbP/profile-icon.png" width="32" height="32"
+              style="border-radius: 50%;" />
+            <div class="profile-dropdown">
+              <img src="https://i.ibb.co/9H2zDbP/profile-icon.png" class="dropdown-img" />
+              <p class="dropdown-name" id="profileName">Manas Tripathi</p>
+              <div class="dropdown-links">
+                <a href="#">Settings</a>
+                <a href="#" id="logoutBtn">Sign Out</a>
+              </div>
+            </div>
+          </div>
+
+    </nav>
+  </header>
+
+
+
+
+  <!-- SIDEBAR -->
+  <aside class="left-sidebar">
+    <div class="sidebar-header">
+      <span class="sidebar-logo">🍰</span>
+      <h2>Menu</h2>
+    </div>
+    <ul class="sidebar-menu">
+      <li><a href="#">🏠 Home</a></li>
+      <li><a href="#">🎂 Cakes</a></li>
+      <li><a href="#">🔥 Trending</a></li>
+      <li><a href="#">⭐ Top Rated</a></li>
+      <li><a href="#">📦 My Orders</a></li>
+      <li><a href="#">📞 Contact</a></li>
+    </ul>
+  </aside>
+
+
+  <section class="menu-container">
+    <div class="cards">
+      <!-- Card 1 -->
+      <div class="card">
+        <div class="badge">Trending</div>
+        <div class="image-container">
+          <img src="images/cake1.jpg" alt="Choco Truffle" />
+        </div>
+        <div class="card-content">
+          <h2 style="text-align: center;">Rose Paradise Chocolate Cake Half Kg</h2>
+          <div class="price"><del>Rs. 799</del> <strong>Rs. 699</strong> <span class="discount">13% OFF</span></div>
+          <div class="rating">★ 4.5 (75 reviews)</div>
+          <div class="btn-group">
+            <button class="order-btn" onclick="window.location.href='order.html'">Order Now</button>
+            <button class="cart-btn" onclick="window.location.href='cart.html'">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Card 2 -->
+      <div class="card">
+        <div class="badge">Trending</div>
+        <div class="image-container">
+          <img src="images/cake2.jpg" alt="Choco Truffle" />
+        </div>
+        <div class="card-content">
+          <h2 style="text-align: center;">Velvety Chocolate Truffle Cake Half Kg</h2>
+          <div class="price"><del>Rs. 799</del> <strong>Rs. 699</strong> <span class="discount">13% OFF</span></div>
+          <div class="rating">★ 4.5 (75 reviews)</div>
+          <div class="btn-group">
+            <button class="order-btn">Order Now</button>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <div class="badge">Trending</div>
+        <div class="image-container">
+          <img src="images/cake3.jpg" alt="Choco Truffle" />
+        </div>
+        <div class="card-content">
+          <h2 style="text-align: center;">Chocolate Caramel Fudge Cake Half Kg</h2>
+          <div class="price"><del>Rs. 799</del> <strong>Rs. 699</strong> <span class="discount">13% OFF</span></div>
+          <div class="rating">★ 4.5 (75 reviews)</div>
+          <div class="btn-group">
+            <button class="order-btn">Order Now</button>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card">
+        <div class="badge">Trending</div>
+        <div class="image-container">
+          <img src="images/cake4.jpg" alt="Choco Truffle" />
+        </div>
+        <div class="card-content">
+          <h2 style="text-align: center;">Birthday Bliss Vanilla Dream Cake- Half Kg</h2>
+          <div class="price"><del>Rs. 799</del> <strong>Rs. 699</strong> <span class="discount">13% OFF</span></div>
+          <div class="rating">★ 4.5 (75 reviews)</div>
+          <div class="btn-group">
+            <button class="order-btn">Order Now</button>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="card">
+        <div class="badge">Trending</div>
+        <div class="image-container">
+          <img src="images/cake5.jpg" alt="Choco Truffle" />
+        </div>
+        <div class="card-content">
+          <h2 style="text-align: center;">Rakhi Truffle Treat Cake Gift: 500 g</h2>
+          <div class="price"><del>Rs. 799</del> <strong>Rs. 699</strong> <span class="discount">13% OFF</span></div>
+          <div class="rating">★ 4.5 (75 reviews)</div>
+          <div class="btn-group">
+            <button class="order-btn">Order Now</button>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Card 6 -->
+      <div class="card">
+        <div class="badge">Trending</div>
+        <div class="image-container">
+          <img src="images/cake6.jpg" alt="Choco Truffle" />
+        </div>
+        <div class="card-content">
+          <h2 style="text-align: center;">Chocolate Mousse Magic Cake 500gm Eggless</h2>
+          <div class="price"><del>Rs. 799</del> <strong>Rs. 699</strong> <span class="discount">13% OFF</span></div>
+          <div class="rating">★ 4.5 (75 reviews)</div>
+          <div class="btn-group">
+            <button class="order-btn">Order Now</button>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Card 7 -->
+      <div class="card">
+        <div class="badge">Trending</div>
+        <div class="image-container">
+          <img src="images/cake7.jpg" alt="Choco Truffle" />
+        </div>
+        <div class="card-content">
+          <h2 style="text-align: center;">Golden Delight Rasmalai Cake</h2>
+          <div class="price"><del>Rs. 799</del> <strong>Rs. 699</strong> <span class="discount">13% OFF</span></div>
+          <div class="rating">★ 4.5 (75 reviews)</div>
+          <div class="btn-group">
+            <button class="order-btn">Order Now</button>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+
+
+      <!-- Card 8 -->
+      <div class="card">
+        <div class="badge">Trending</div>
+        <div class="image-container">
+          <img src="images/cake8.jpg" alt="Choco Truffle" />
+        </div>
+        <div class="card-content">
+          <h2 style="text-align: center;">Black Forest Cake Half kg Eggless</h2>
+          <div class="price"><del>Rs. 799</del> <strong>Rs. 699</strong> <span class="discount">13% OFF</span></div>
+          <div class="rating">★ 4.5 (75 reviews)</div>
+          <div class="btn-group">
+            <button class="order-btn">Order Now</button>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Card 9 -->
+      <div class="card">
+        <div class="badge">Trending</div>
+        <div class="image-container">
+          <img src="images/cake9.jpg" alt="Choco Truffle" />
+        </div>
+        <div class="card-content">
+          <h2 style="text-align: center;">Velvety Chocolate Truffle Cake- 500 Gm</h2>
+          <div class="price"><del>Rs. 799</del> <strong>Rs. 699</strong> <span class="discount">13% OFF</span></div>
+          <div class="rating">★ 4.5 (75 reviews)</div>
+          <div class="btn-group">
+            <button class="order-btn">Order Now</button>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Card 10 -->
+      <div class="card">
+        <div class="badge">Trending</div>
+        <div class="image-container">
+          <img src="images/cake10.jpg" alt="Choco Truffle" />
+        </div>
+        <div class="card-content">
+          <h2 style="text-align: center;">Cream Drop Chocolate Cake Half Kg</h2>
+          <div class="price"><del>Rs. 799</del> <strong>Rs. 699</strong> <span class="discount">13% OFF</span></div>
+          <div class="rating">★ 4.5 (75 reviews)</div>
+          <div class="btn-group">
+            <button class="order-btn">Order Now</button>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Card 11 -->
+      <div class="card">
+        <div class="badge">Trending</div>
+        <div class="image-container">
+          <img src="images/cake11.jpg" alt="Choco Truffle" />
+        </div>
+        <div class="card-content">
+          <h2 style="text-align: center;">Creamy Drip Chocolate Cake Half Kg</h2>
+          <div class="price"><del>Rs. 799</del> <strong>Rs. 699</strong> <span class="discount">13% OFF</span></div>
+          <div class="rating">★ 4.5 (75 reviews)</div>
+          <div class="btn-group">
+            <button class="order-btn">Order Now</button>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 12 -->
+      <div class="card">
+        <div class="badge green">India ♡ It</div>
+        <div class="image-container">
+          <img src="images/cake12.jpg" alt="Buttery Cream Cake" />
+        </div>
+        <div class="card-content">
+          <h2>Golden Butterscotch Cake Half Kg</h2>
+          <div class="rating">★ 5.0 (22 reviews)</div>
+          <div class="price"><del>Rs. 799</del> <strong>Rs. 699</strong> <span class="discount">13% OFF</span></div>
+          <div class="delivery">Earliest Delivery: <span>Today</span></div>
+          <div class="btn-group">
+            <button class="auth-action-btn" onclick="handleSignup()">Sign Up</button>
+            <button class="auth-action-btn" onclick="handleLogin()">Login</button>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- 
+ <footer class="footer">
+
+  <div class="footer-main">
+    <div class="footer-contact">
+      <img src="your-logo.png" alt="Logo" class="footer-logo">
+      <p>
+  <img src="svg/telephone.svg" alt="Phone" style="width:20px; vertical-align:middle; margin-right:8px;">
+  Telephone<br>+91 6386466883 (9AM–9PM)
+</p>
+
+      <p>
+        <img src="svg/whatsapp.svg" alt="Phone" style="width:20px; vertical-align:middle; margin-right:8px;"><i class="fa fa-whatsapp"></i> WhatsApp chat support<br>7070645386 (9AM–9PM)</p>
+      <p>
+        <img src="svg/email.svg" alt="Phone" style="width:20px; vertical-align:middle; margin-right:8px;"><i class="fa fa-envelope"></i> Email <br>manastripathi22@gmail.com</p>
+    </div>
+
+    <div class="footer-links">
+      
+  
+    
+  <div class="footer-bottom">
+    <p>© 2025, My Cake Shop</p>
+    <div class="social-icons">
+      <img src="fssai.png" alt="FSSAI" class="fssai-logo">
+      <a href="#"><i class="fa fa-instagram"></i></a>
+      <a href="#"><i class="fa fa-facebook"></i></a>
+    </div>
+  </div>
+</footer> -->
+
+  <footer class="custom-footer">
+  <div class="footer-top">
+
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Order Now</a></li>
+        <li><a href="#">Franchise</a></li>
+        <li><a href="#">Blogs</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Follow Us</h4>
+      <ul class="social-links">
+        <li>
+          <a href="#"><img src="svg/facebook.svg" alt="Facebook" /> Facebook</a>
+        </li>
+        <li>
+          <a href="#"><img src="svg/instagram.svg" alt="Instagram" /> Instagram</a>
+        </li>
+        <li>
+          <a href="#"><img src="svg/whatsapp.svg" alt="Whatsapp" /> Whatsapp</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Divine Desserts. All rights reserved.</p>
+  </div>
+</footer>
+
+      <!-- Optional SVG icons -->
+      <svg style="display: none;">
+        <symbol id="phone-icon" viewBox="0 0 24 24">
+          <path
+            d="M6.62 10.79a15.09 15.09 0 006.59 6.59l2.2-2.2a1 1 0 011.11-.21 11.36 11.36 0 003.58.57 1 1 0 011 1v3.61a1 1 0 01-1 1A17 17 0 013 5a1 1 0 011-1h3.61a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.21 1.11z" />
+        </symbol>
+        <symbol id="email-icon" viewBox="0 0 24 24">
+          <path
+            d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 2v.01L12 13 4 6.01V6h16zM4 18V8.23l7.39 5.66a1 1 0 001.22 0L20 8.23V18H4z" />
+        </symbol>
+      </svg>
+  </footer>
+  
+
+
+
+  <!-- LOGIN / SIGNUP POPUP -->
+  <div class="auth-popup" id="authPopup">
+    <div class="auth-container">
+      <span class="close-btn" onclick="closeAuthPopup()">×</span>
+      <h1 class="logo2">🍰 Divine Desserts</h1>
+      <h2 id="authTitle">Login</h2>
+
+      <!-- LOGIN FORM -->
+      <div id="loginForm">
+        <input type="email" placeholder="Email" />
+        <input type="password" placeholder="Password" />
+        <button class="auth-action-btn" onclick="handleLogin()">Continue</button>
+        <p class="switch-auth">
+          Don't have an account? <span onclick="toggleAuthMode()">Sign Up</span>
+        </p>
+      </div>
+
+      <!-- SIGNUP FORM -->
+      <div id="signupForm" style="display: none;">
+        <input type="text" id="signupName" placeholder="Full Name" />
+        <input type="email" id="signupEmail" placeholder="Email" />
+        <input type="password" id="signupPassword" placeholder="Create Password" />
+        <input type="password" id="signupConfirmPassword" placeholder="Confirm Password" />
+        <button class="auth-action-btn" onclick="handleSignup()">Sign Up</button>
+        <p class="switch-auth">
+          Already have an account? <span onclick="toggleAuthMode()">Login</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+
+</html>

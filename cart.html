@@ -1,0 +1,11 @@
+<h2>Cart</h2>
+<div id="cart-item"></div>
+
+<script>
+  const cart = JSON.parse(localStorage.getItem("cart"));
+  document.getElementById("cart-item").innerHTML = `
+    <h3>${cart.name}</h3>
+    <img src="${cart.image}">
+    <p>Price: ₹${cart.price}</p>
+  `;
+</script>
